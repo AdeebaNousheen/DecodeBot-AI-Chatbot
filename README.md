@@ -1,11 +1,5 @@
 # 🤖 DecodeBot – Rule-Based AI Chatbot
 
-\<p align="center">   \<b>A Beginner-Friendly Python Chatbot | DecodeLabs AI Internship – Project 1\</b> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/AI-Rule--Based-purple](https://img.shields.io/badge/AI-Rule--Based-purple)" />   \<img src="[https://img.shields.io/badge/Platform-Google%20Colab-orange?logo=googlecolab&logoColor=white](https://img.shields.io/badge/Platform-Google%20Colab-orange?logo=googlecolab\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Status-Completed-success](https://img.shields.io/badge/Status-Completed-success)" /> \</p>
-
----
-
 ## 🌟 About the Project
 
 **DecodeBot** is a simple, interactive, rule-based AI chatbot developed using Python as part of **Project 1 of the DecodeLabs Artificial Intelligence Internship**.
