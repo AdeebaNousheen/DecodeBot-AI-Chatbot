@@ -10,6 +10,10 @@ The project demonstrates fundamental AI concepts such as rule-based decision-mak
 
 ## 🖥️ Project Preview
 
+<p align="center">
+  <img src="DecodeBot%20AI%20Chatbot%20PREVIEW.png" alt="DecodeBot Project Preview" width="100%">
+</p>
+
 ### 🤖 DecodeBot – Chatbot Interface
 ![DecodeBot Welcome Screen](DecodeBot_AI_Chatbot%20-1%20.jpeg)
 
